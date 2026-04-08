@@ -1,0 +1,5 @@
+theme=True
+fontSize=12
+language=en
+autoSave=True
+debug=False
